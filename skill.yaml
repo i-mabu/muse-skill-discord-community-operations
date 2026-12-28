@@ -1,0 +1,5 @@
+name: "discord_community_operations"
+title: "Discord Community and Bot Operations"
+description: "Set up, standardize, audit, and clean up Discord servers and their bots, including channels, roles, onboarding, fixed messages, permissions, and real-message verification, when asked to create or rework a server or its bots."
+category: "Work and knowledge"
+include_in_prompt: true
