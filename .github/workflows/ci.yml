@@ -4,9 +4,17 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -18,7 +26,7 @@ jobs:
           import pathlib, sys
           root = pathlib.Path(".")
           ok = True
-          for name in ("SKILL.md", "skill.yaml"):
+          for name in ("SKILL.md", "skill.yaml", "README.md", "README.ja.md", "LICENSE", "CHANGELOG.md"):
               if not (root / name).is_file():
                   print(f"missing {name}"); ok = False
           if ok:
