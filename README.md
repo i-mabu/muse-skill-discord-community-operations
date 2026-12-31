@@ -1,13 +1,13 @@
 # 🤖 Discord Community and Bot Operations
 
-[日本語](README.ja.md)
+[English](README.en.md)
 
-A Muse skill for setting up, standardizing, auditing, and cleaning up Discord servers and their bots: channels, roles, onboarding, fixed messages, permissions, bot replacement without losing features members use, cleanup by exact identity, and verification with real events in the real server.
+DiscordサーバーとBotの構築・標準化・監査・整理のためのClaude Skillです。チャンネル、ロール、オンボーディング、固定メッセージ、権限、メンバーが使う機能を失わないBot置き換え、正確なIDによる整理、実サーバーでの実イベント検証を扱います。
 
-## Usage
+## 使い方
 
-Install this repository as a Muse custom skill (a directory containing `SKILL.md` and `skill.yaml`), then ask Muse for work in this area; the skill's `description` in `skill.yaml` decides when it is loaded.
+このリポジトリをClaudeのカスタムSkill（`SKILL.md` と `skill.yaml` を含むディレクトリ）として配置し、この分野の作業を依頼してください。読み込みの判断は `skill.yaml` の `description` で行われます。
 
-## License
+## ライセンス
 
-MIT License. See [LICENSE](LICENSE).
+MITライセンスです。詳細は [LICENSE](LICENSE) を参照してください。
